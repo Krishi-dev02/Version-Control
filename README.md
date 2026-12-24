@@ -22,3 +22,7 @@ Sample artifacts created while learning Git version control: how config files, e
 ## Author
 
 [Krishi](https://github.com/Krishi-dev02) — learning in public.
+
+## Educational use
+
+Practice material for learning Git and version-control workflows safely in a sandbox repository.
