@@ -1,11 +1,11 @@
 application:
   name: sample-devops-app
-  version: 1.0
+  version: "1.0"
 
 server:
   port: 8080
   host: localhost
-  
+
 database:
   type: mysql
   host: localhost
