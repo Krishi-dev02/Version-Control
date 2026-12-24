@@ -1,5 +1,7 @@
 node_modules/
 .env
-*.10g
+.env.*
+!.env.example
+*.log
 build/
 dist/
